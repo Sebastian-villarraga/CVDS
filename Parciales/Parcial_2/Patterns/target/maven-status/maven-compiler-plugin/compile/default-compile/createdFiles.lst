@@ -1,0 +1,6 @@
+edu\eci\cvds\patterns\archetype\pago\fechaValidator.class
+edu\eci\cvds\patterns\archetype\App.class
+edu\eci\cvds\patterns\archetype\pago\PagoService.class
+edu\eci\cvds\patterns\archetype\pago\Pago.class
+edu\eci\cvds\patterns\archetype\producto\Producto.class
+edu\eci\cvds\patterns\archetype\main\Main.class
